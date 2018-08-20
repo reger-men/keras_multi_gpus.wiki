@@ -17,5 +17,6 @@ Since it is authentication using cookie, it is necessary to acquire cookie first
 
 
 ***
-`PACKAGE_ID = 1` for gtFine and 
-`PACKAGE_ID = 3` for leftImg8bit.
+> `PACKAGE_ID = 1` for gtFine 
+
+> `PACKAGE_ID = 3` for leftImg8bit.
